@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "itemcombine:block/combininatorside",
+    "up": "itemcombine:block/combininatorside",
+    "north": "itemcombine:block/combininatorside",
+    "east": "itemcombine:block/combininatorside",
+    "south": "itemcombine:block/combininatorside",
+    "west": "itemcombine:block/combininatorside",
+    "particle": "itemcombine:block/combininatorside"
+  }
+}

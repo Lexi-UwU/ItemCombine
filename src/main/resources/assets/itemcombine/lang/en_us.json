@@ -1,0 +1,6 @@
+{
+  "item.itemcombine.combininator": "Combininator",
+  "gui.itemcombine.combininator_ui.button_convert": "Combine",
+  "gui.itemcombine.combininator_ui.label_empty": "+",
+  "gui.itemcombine.combininator_ui.label_empty1": "->"
+}

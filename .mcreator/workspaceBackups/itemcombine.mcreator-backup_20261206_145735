@@ -1,0 +1,116 @@
+{
+  "mod_elements": [
+    {
+      "name": "Combininator",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "combininator",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/itemcombine/items/combininator.json",
+          "src/main/resources/data/itemcombine/loot_table/blocks/combininator.json",
+          "src/main/java/net/lexicat/itemcombine/block/CombininatorBlock.java",
+          "src/main/resources/assets/itemcombine/blockstates/combininator.json",
+          "src/main/java/net/lexicat/itemcombine/block/entity/CombininatorBlockEntity.java",
+          "src/main/resources/assets/itemcombine/models/item/combininator.json",
+          "src/main/resources/assets/itemcombine/models/block/combininator.json"
+        ]
+      }
+    },
+    {
+      "name": "CombininatorUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "combininator_ui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/lexicat/itemcombine/client/gui/CombininatorUIScreen.java",
+          "src/main/java/net/lexicat/itemcombine/network/CombininatorUIButtonMessage.java",
+          "src/main/java/net/lexicat/itemcombine/world/inventory/CombininatorUIMenu.java"
+        ]
+      }
+    },
+    {
+      "name": "CombineProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "combine_procedure",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/lexicat/itemcombine/procedures/CombineProcedureProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:blocks_motion": [
+      "~Combininator@CUSTOM:Combininator"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.itemcombine.combininator": "Combininator",
+      "gui.itemcombine.combininator_ui.button_convert": "Combine",
+      "gui.itemcombine.combininator_ui.label_empty": "+",
+      "gui.itemcombine.combininator_ui.label_empty1": "-\u003e"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/lexicat/itemcombine/init/ItemcombineModScreens.java",
+      "src/main/java/net/lexicat/itemcombine/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/lexicat/itemcombine/init/ItemcombineModMenus.java",
+      "src/main/java/net/lexicat/itemcombine/init/ItemcombineModBlocks.java",
+      "src/main/java/net/lexicat/itemcombine/mixin/ServerPlayerMixin.java",
+      "src/main/java/net/lexicat/itemcombine/init/ItemcombineModItems.java",
+      "src/main/java/net/lexicat/itemcombine/mixin/RepairItemRecipeMixin.java",
+      "src/main/java/net/lexicat/itemcombine/init/ItemcombineModBlockEntities.java",
+      "src/main/resources/META-INF/itemcombine.classtweaker",
+      "src/main/resources/itemcombine.mixins.json",
+      "src/main/java/net/lexicat/itemcombine/mixin/ItemStackMixin.java",
+      "src/main/java/net/lexicat/itemcombine/event/PlayerEvents.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/lexicat/itemcombine/init/ItemcombineModTabs.java",
+      "src/main/resources/fabric.mod.json",
+      "src/main/java/net/lexicat/itemcombine/mixin/CommandsMixin.java",
+      "src/main/java/net/lexicat/itemcombine/event/LivingEntityEvents.java",
+      "src/main/java/net/lexicat/itemcombine/mixin/LivingEntityMixin.java",
+      "src/main/java/net/lexicat/itemcombine/mixin/BlockItemMixin.java",
+      "src/main/java/net/lexicat/itemcombine/ItemcombineMod.java",
+      "src/main/java/net/lexicat/itemcombine/ItemcombineModClient.java",
+      "src/main/java/net/lexicat/itemcombine/mixin/ExperienceOrbMixin.java",
+      "src/main/java/net/lexicat/itemcombine/event/ItemEvents.java",
+      "src/main/java/net/lexicat/itemcombine/event/BlockEvents.java",
+      "src/main/java/net/lexicat/itemcombine/mixin/PlayerMixin.java",
+      "src/main/java/net/lexicat/itemcombine/mixin/BoneMealItemMixin.java",
+      "src/main/java/net/lexicat/itemcombine/event/MiscEvents.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "itemcombine",
+    "modName": "ItemCombine",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "fabric-26.3",
+    "modElementsPackage": "net.lexicat.itemcombine"
+  },
+  "mcreatorVersion": 202600349611
+}

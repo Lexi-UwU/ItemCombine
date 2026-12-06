@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "net.lexicat.itemcombine.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "refmap": "itemcombine.refmap.json",
+  "mixins": [
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "ItemStackMixin",
+    "BlockItemMixin",
+    "BoneMealItemMixin",
+    "CommandsMixin",
+    "ExperienceOrbMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8.4"
+}

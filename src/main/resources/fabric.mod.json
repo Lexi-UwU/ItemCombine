@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "itemcombine",
+  "version": "1.0.0",
+  "name": "ItemCombine",
+  "authors": [
+    "MCreator"
+  ],
+  "contact": {
+    "homepage": "https://mcreator.net",
+    "sources": ""
+  },
+  "license": "Not specified",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.lexicat.itemcombine.ItemcombineMod"
+    ],
+    "client": [
+      "net.lexicat.itemcombine.ItemcombineModClient"
+    ]
+  },
+  "mixins": [
+    "itemcombine.mixins.json"
+  ],
+  "accessWidener": "META-INF/itemcombine.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
